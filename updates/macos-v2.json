@@ -1,0 +1,12 @@
+{
+  "version": "6.1.18",
+  "notes": "VYRON 6.1.18: macOS signing key transition",
+  "pub_date": "2026-12-12T12:02:47Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/ScaleUPPeisov/vyron-releases/releases/download/v6.1.18/VYRON.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVRU3BiaUZ3ZkhkTG9FeWdGb2dVdTVzRWlVTGZGUFJrV0VreHk2WmRBdG50ZFNqVDB0aWU2T05SWHNZZXozbVByaWpYd0MwUWo2ZzhnMUNPL0tqMUF1cTNCVStaU201d3dzPQp0cnVzdGVkIGNvbW1lbnQ6IFZZUk9OIDYuMS4xOCBtYWNPUyBBUk02NApaaEJ2cDkvK2o0YlNIdm5MeE81UXZMSlZFd0hEQXJUQUdrMno0N1RRQ3BzRmxHbmt5ZkVGdHBwOVFTTXZRNG5xblNPai9JekNpbkp5VUJIUFArM2NBQT09Cg==",
+      "sha256": "361a5ae2e69617e491f61f0c28b0058fe8a558d67023d03daebf917cf62cde7e"
+    }
+  }
+}
